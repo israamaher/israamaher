@@ -1,4 +1,12 @@
-## Hi there 👋
+# 👋 Hi, I'm Israa
+
+Front-end developer specializing in **React**.
+Graduate of the ALX Africa software engineering program.
+
+## 🛠 Skills
+- JavaScript (ES6+), React, HTML, CSS
+- Tailwind CSS
+- Git & GitHub
 
 <!--
 **israamaher/israamaher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
